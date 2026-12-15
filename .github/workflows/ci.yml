@@ -20,5 +20,8 @@ jobs:
       - name: Check Docker
         run: docker --version
 
+      - name: Install Terraform
+        uses: hashicorp/setup-terraform@v3
+
       - name: Check Terraform
         run: terraform version
