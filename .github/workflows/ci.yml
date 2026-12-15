@@ -1,0 +1,24 @@
+name: AWS DevOps CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Verify GitHub Actions
+        run: echo "GitHub Actions pipeline started successfully"
+
+      - name: Check Docker
+        run: docker --version
+
+      - name: Check Terraform
+        run: terraform version
