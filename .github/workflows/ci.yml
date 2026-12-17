@@ -27,3 +27,5 @@ jobs:
 
       - name: Check Terraform
         run: terraform version
+      - name: Build Docker Image
+        run: docker build -t aws-devops-app:latest ./app
